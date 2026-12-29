@@ -1,0 +1,4 @@
+const userName = "Alex";
+let score = 10;
+
+console.log(`Hello, ${userName}! Your score is ${score}.`);
