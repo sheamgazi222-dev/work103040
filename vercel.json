@@ -1,4 +1,9 @@
-const userName = "Alex";
-let score = 10;
-
-console.log(`Hello, ${userName}! Your score is ${score}.`);
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
